@@ -1,6 +1,7 @@
 package ru.mon51.weather
 
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import org.json.JSONArray
 import java.io.InputStreamReader
 import java.net.HttpURLConnection
